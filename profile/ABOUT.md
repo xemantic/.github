@@ -65,27 +65,27 @@ Lines of code across all Xemantic open source projects:
 | Language | Files | Lines of Code |
 |----------|------:|--------------:|
 | JSON | 389 | 959561 |
-| Kotlin | 2606 | 760465 |
-| Markdown | 2359 | 327522 |
+| Kotlin | 2661 | 776229 |
+| Markdown | 2369 | 328189 |
 | HTML | 219 | 66123 |
 | Python | 270 | 53677 |
 | CSS | 33 | 30731 |
 | XML | 126 | 21976 |
 | Text | 92 | 19334 |
-| Gradle | 200 | 11958 |
+| Gradle | 209 | 12161 |
+| Java | 651 | 8187 |
 | JavaScript | 62 | 7554 |
 | Go | 24 | 7117 |
-| Java | 474 | 7062 |
-| Bourne Shell | 70 | 5301 |
-| YAML | 106 | 3390 |
+| Bourne Shell | 70 | 5302 |
+| YAML | 106 | 3392 |
 | Scheme | 4 | 3159 |
 | TypeScript | 65 | 2434 |
-| TOML | 50 | 1665 |
+| TOML | 50 | 1669 |
 | SVG | 23 | 1577 |
 | DOS Batch | 19 | 1300 |
 | Maven | 18 | 1190 |
 | Rust | 14 | 1028 |
-| Properties | 83 | 504 |
+| Properties | 86 | 526 |
 | Bourne Again Shell | 5 | 306 |
 | HCL | 5 | 294 |
 | Groovy | 2 | 203 |
